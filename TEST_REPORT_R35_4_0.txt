@@ -1,0 +1,16 @@
+BARSAN R35.4.0 — Test Report
+
+Automated pytest: 49 passed
+Python runtime compile: passed
+Railway variables duplicate-key audit: passed (0 duplicate keys)
+Railway PORT override audit: passed (no PORT variable)
+Adaptive QA regressions covered:
+- 10-item hiring list completeness
+- hiring paraphrase classification
+- recruitment vs service-revocation semantic separation
+- market 9km decision excludes sibling regions
+- peer-topic chunk separation
+- zero spatial-neighbor retrieval
+- existing Railway health/origin/bootstrap regression suite
+
+Final archive is additionally checked with unzip -t before delivery.

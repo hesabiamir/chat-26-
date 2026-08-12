@@ -1,0 +1,204 @@
+{
+  "release": "R35_4_0_ADAPTIVE_QUERY_INTELLIGENCE",
+  "version": "35.4.0",
+  "ingestion_version": 7,
+  "answer_cache_namespace": "barsan-r35-4-0-adaptive-query",
+  "tests": "49 passed",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "size_bytes": 368,
+      "sha256": "71798fef23ed12969538f0f46b2b2b655f19327c75ba8bbebb97aa61af5502f8"
+    },
+    {
+      "path": ".env.example",
+      "size_bytes": 13831,
+      "sha256": "5c8e12128e89adc64d5a7f22b7f5086cd1d0136c00c8ada8ced4edebafb555c7"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 98,
+      "sha256": "aa56a301e00ecf9a9a976fa0046e5748780782bc66c8095d82e1325fd7ce53d6"
+    },
+    {
+      "path": ".python-version",
+      "size_bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    {
+      "path": "barsan_cargo.py",
+      "size_bytes": 14008,
+      "sha256": "9190594e30bb0d78efdd1906d0242ec202aef0e6496e7d9c898b0de9820c8b25"
+    },
+    {
+      "path": "barsan_location.py",
+      "size_bytes": 19756,
+      "sha256": "2ce68712436b10f1573202a4afdf1e492be5b134588572e367cb5382ba955383"
+    },
+    {
+      "path": "CHANGES_R35_4_0_FA.txt",
+      "size_bytes": 3455,
+      "sha256": "054d7473d33a1f8560e10cb6e62d413ac239d340b3283f160cb1991e3fe4abf5"
+    },
+    {
+      "path": "deep_rag.py",
+      "size_bytes": 39570,
+      "sha256": "a696238eed2059322ad6207aa6c49bb54300aadd41f7810a41a9a3757840b5c8"
+    },
+    {
+      "path": "DEPLOY_CHECKLIST_R35_4_0_FA.txt",
+      "size_bytes": 1501,
+      "sha256": "1e97d05e69b3ce440f5d2a55a35099f801ac3e67e5c76c252da13729aa28b9b8"
+    },
+    {
+      "path": "Dockerfile",
+      "size_bytes": 1882,
+      "sha256": "b0c8c7e08d48c8da97bffc92de12bf85a7bc97f2df9fcd29e0709ef693cb10d6"
+    },
+    {
+      "path": "FAQ_TEMPLATE.csv",
+      "size_bytes": 389,
+      "sha256": "1209f608d8983a72719fea5db33245f2e14041a5c0d743be393c19ff5101226f"
+    },
+    {
+      "path": "focused_qa.py",
+      "size_bytes": 15194,
+      "sha256": "498c15fa2e828f6d314523676dea3ac44140ea145e90846c53fb6adb888dbe72"
+    },
+    {
+      "path": "main.py",
+      "size_bytes": 599690,
+      "sha256": "b24a67008683c7e3af3d04a7cc7b5c835e207bfcd2c734f0dd57fd6b311e9687"
+    },
+    {
+      "path": "ops_runtime.py",
+      "size_bytes": 5705,
+      "sha256": "1384f7c16556480b3de5181db54f6811d5639d0d3a2eaac28d0bc843e05925a6"
+    },
+    {
+      "path": "provider_runtime.py",
+      "size_bytes": 2033,
+      "sha256": "90ecbca7c778990efab90b0736ea0f3790c22ebd41065593e8500bcc3de244fd"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 444,
+      "sha256": "67896b7722f0b698a1d65701536622c6e0eb87e15550e10a2ba3649748ed36c4"
+    },
+    {
+      "path": "pytest.ini",
+      "size_bytes": 76,
+      "sha256": "5a731180df67ccb4e2136cd0d8e18f80e74ab8529dfb7bcf854cb187e76d5723"
+    },
+    {
+      "path": "rag_engine.py",
+      "size_bytes": 5973,
+      "sha256": "c2d5870e7fae89d2787faa99b6c2afb027a2f9588e0a9eb5a412e1db007b51f2"
+    },
+    {
+      "path": "railway.json",
+      "size_bytes": 325,
+      "sha256": "bd1c3fde2dd692b5ac98cafd11ae459a16b93073f72be1ef8ef7febe6f967181"
+    },
+    {
+      "path": "railway_start.py",
+      "size_bytes": 11411,
+      "sha256": "ca1b536358516c189f9df55a567a53a38da25689fb5997c12ec3fbae24c61da5"
+    },
+    {
+      "path": "RAILWAY_VARIABLES_PATCH_R35_4_0.txt",
+      "size_bytes": 1399,
+      "sha256": "e11472b89409c87fe32bed2e6b8d5175f65ae8b0c5dd8e6e295330a2d8e7378d"
+    },
+    {
+      "path": "RAILWAY_VARIABLES_R35_4_0.txt",
+      "size_bytes": 14045,
+      "sha256": "10a91f534fbe968d1c60adabe7dddc6201b4ee0cb76c601d6c02cefe768e37a7"
+    },
+    {
+      "path": "README_R35_4_0_RAILWAY_FA.txt",
+      "size_bytes": 1981,
+      "sha256": "d9dbb29b424047afda72a0207cdff5fabb7f9aa3b55392e72720f9f609d95e82"
+    },
+    {
+      "path": "release_info.py",
+      "size_bytes": 255,
+      "sha256": "da156f950d4d4f5b1a3cd7eef5b4f14b04d86e435f33c511432e2bf0c3534f31"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size_bytes": 105,
+      "sha256": "8ead06618c3b3a67d126e5838770876502b18feb3addeddc6f4dde4648997908"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "size_bytes": 540,
+      "sha256": "db4c0b9cae557f249947d8deedb6ab48c5b2e2ec189b2fe13d24015e8a3df930"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 25,
+      "sha256": "afc73932da04b8833d5e39e973b53774f10039d995044c706eb1cd50b41938d3"
+    },
+    {
+      "path": "runtime_guards.py",
+      "size_bytes": 1809,
+      "sha256": "1663cf80fa77c37c6c5b182177c9e8c8bc536b67f8c377eee93c797bd0600e7c"
+    },
+    {
+      "path": "source_quality.py",
+      "size_bytes": 6984,
+      "sha256": "24bfbd9b418eca431a46169ce3bc5e672cf6e638f87bef1cffa9408ab866df38"
+    },
+    {
+      "path": "test_adaptive_query_intelligence.py",
+      "size_bytes": 3794,
+      "sha256": "e59258a5a1d513d51a086063fe1a441205773141f248a8ec44700253967ec0b8"
+    },
+    {
+      "path": "test_deployment.py",
+      "size_bytes": 13442,
+      "sha256": "686160ee3f992a70bb66e22a096f9b85d58da0f4891b6b31cdf4ffeddd504bce"
+    },
+    {
+      "path": "test_focused_qa.py",
+      "size_bytes": 1986,
+      "sha256": "b3965ae41cd84f96d397fffb4c435a062327ddd5e09bbc4c6758d64de8023192"
+    },
+    {
+      "path": "test_origin_guard.py",
+      "size_bytes": 2412,
+      "sha256": "3113f6761dd0a1d152c40a8e82e0965e308c877e098b6e82b01dc1cada73232f"
+    },
+    {
+      "path": "TEST_REPORT_R35_4_0.txt",
+      "size_bytes": 611,
+      "sha256": "89af91ab44aeb262daf64fbf73c99290ce7bb3a7634d4afa2fb43bca57c162c9"
+    },
+    {
+      "path": "test_semantic_reasoning.py",
+      "size_bytes": 2667,
+      "sha256": "f325465a792ffb302df7986f3cd93fe2a9951d1382c37e400a43129c84512c7c"
+    },
+    {
+      "path": "thinking_loader.mp4",
+      "size_bytes": 84658,
+      "sha256": "ff0694edcfc422080990f3766048a6f99523759189388913165e2286a767c279"
+    },
+    {
+      "path": "ui_components.py",
+      "size_bytes": 1951,
+      "sha256": "d84fbdc1a56f4c80593fbbb33b23d5970bd88bf4a0e0f1bd5e709f77417caf43"
+    },
+    {
+      "path": "ui_templates.py",
+      "size_bytes": 178756,
+      "sha256": "b45e2020c0b88e513ec4e069efc30d916fab2c1d7e661c62c8ce81ef8488e3ce"
+    },
+    {
+      "path": "UPLOAD_TO_REPOSITORY_ROOT_FA.txt",
+      "size_bytes": 646,
+      "sha256": "77cf47ac8d8bdfac0dfd4dc633d68679b58a10c289c4d1844d2a4951814d9959"
+    }
+  ]
+}

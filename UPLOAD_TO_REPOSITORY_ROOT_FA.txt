@@ -1,0 +1,8 @@
+روش صحیح قرار دادن فایل‌ها در GitHub
+
+1) فایل BARSAN_FINAL_R3535.zip را روی کامپیوتر Extract کنید.
+2) تمام فایل‌های داخل آن را مستقیم در Root همان Repository که Railway به آن متصل است Upload/Replace کنید.
+3) خود ZIP را به‌تنهایی به‌عنوان سورس Deploy نکنید.
+4) Dockerfile، railway.json، main.py و railway_start.py باید هم‌سطح و در Root باشند.
+5) پس از Commit، Railway باید Builder=DOCKERFILE را از railway.json بگیرد.
+6) PORT را در Variables دستی تعریف نکنید.
